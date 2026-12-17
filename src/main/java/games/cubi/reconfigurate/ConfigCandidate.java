@@ -56,6 +56,15 @@ public final class ConfigCandidate {
         dirty = true;
     }
 
+    /** Updates a raw value and marks this candidate dirty if the value changes. */
+    public void setRaw(NodePath path, Object value) {
+        ConfigurationNode target = node.node(path.array());
+        if (!Objects.equals(target.raw(), value)) {
+            target.raw(value);
+            markDirty();
+        }
+    }
+
     public boolean hasDefault(NodePath path) {
         return !defaults.node(path.array()).virtual();
     }
