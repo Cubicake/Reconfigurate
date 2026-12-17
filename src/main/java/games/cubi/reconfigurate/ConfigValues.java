@@ -1,9 +1,9 @@
 package games.cubi.reconfigurate;
 
+import org.geysermc.configurate.yaml.YamlConfigurationLoader;
 import org.spongepowered.configurate.ConfigurationNode;
 import org.spongepowered.configurate.ConfigurationOptions;
 import org.spongepowered.configurate.ConfigurateException;
-import org.spongepowered.configurate.yaml.YamlConfigurationLoader;
 
 import java.util.Collections;
 import java.util.LinkedHashMap;

@@ -1,12 +1,12 @@
 package games.cubi.reconfigurate;
 
+import org.geysermc.configurate.yaml.NodeStyle;
+import org.geysermc.configurate.yaml.YamlConfigurationLoader;
 import org.spongepowered.configurate.CommentedConfigurationNode;
 import org.spongepowered.configurate.ConfigurationOptions;
 import org.spongepowered.configurate.loader.ConfigurationLoader;
 import org.spongepowered.configurate.loader.HeaderMode;
 import org.spongepowered.configurate.serialize.SerializationException;
-import org.spongepowered.configurate.yaml.NodeStyle;
-import org.spongepowered.configurate.yaml.YamlConfigurationLoader;
 
 import java.io.IOException;
 import java.nio.file.AtomicMoveNotSupportedException;

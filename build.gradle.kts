@@ -2,15 +2,18 @@ plugins {
     id("java-library")
 }
 
-val patchedConfigurateYamlJar = rootProject.file("libraries/configurate-yaml/yaml-4.3.0-SNAPSHOT-cubi.jar")
-
 repositories {
     mavenCentral()
+    maven("https://repo.papermc.io/repository/maven-public/") {
+        content { includeGroup("org.geysermc.configurate") }
+    }
 }
 
 dependencies {
     compileOnly("org.spongepowered:configurate-core:4.2.0")
-    compileOnly(files(patchedConfigurateYamlJar))
+    compileOnly("org.geysermc.configurate:configurate-yaml:4.3.0") {
+        isTransitive = false
+    }
 }
 
 java {
